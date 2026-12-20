@@ -1,0 +1,12 @@
+{
+  "name": "huanhuo-video",
+  "private": true,
+  "type": "module",
+  "description": "换活宣传视频的录制与合成脚本",
+  "scripts": {
+    "record": "node record.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}
