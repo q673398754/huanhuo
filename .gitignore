@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-demo/
+data/
+*.db
+*.db-wal
+*.db-shm
+.env
+.DS_Store
+src/fonts.css
+video/node_modules/
+video/out/
