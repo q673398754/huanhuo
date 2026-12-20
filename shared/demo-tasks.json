@@ -1,0 +1,252 @@
+{
+  "password": "huanhuo123",
+  "grant": 10,
+  "users": [
+    {
+      "email": "admin@huanhuo.local",
+      "name": "站长",
+      "role": "admin",
+      "bio": "维护社区，处理举报和争议。"
+    },
+    {
+      "email": "linxia@example.com",
+      "name": "林夏",
+      "role": "user",
+      "bio": "独立译者，周末有空，手里有翻译和润色的活。"
+    },
+    {
+      "email": "zhouyu@example.com",
+      "name": "周屿",
+      "role": "user",
+      "bio": "写脚本的，偏好数据整理类任务。"
+    },
+    {
+      "email": "chenmo@example.com",
+      "name": "陈墨",
+      "role": "user",
+      "bio": "公众号写手，长期缺人做排版和校对。"
+    },
+    {
+      "email": "xuzhiyao@example.com",
+      "name": "许知遥",
+      "role": "user",
+      "bio": "设计出身，接海报、封面和界面文案。"
+    }
+  ],
+  "tasks": [
+    {
+      "owner": "林夏",
+      "title": "把一篇 3000 字的产品说明译成英文",
+      "category": "翻译",
+      "credits": 5,
+      "description": "一份 SaaS 产品的中文说明文档，术语表已经整理好。需要译成自然的美式英文，保持原有的段落和标题层级，不要漏掉表格里的短句。",
+      "deliverable": "Markdown 文件，术语按术语表统一。",
+      "status": "open",
+      "worker": null,
+      "submission": null,
+      "ago": 1,
+      "reviews": []
+    },
+    {
+      "owner": "周屿",
+      "title": "把 200 条 CSV 记录清洗成规范表格",
+      "category": "数据整理",
+      "credits": 3,
+      "description": "导出的一批客户反馈，字段有缺失、日期格式混乱、重复行。需要去重、补齐日期格式，并把分类列统一成给定的一组值。",
+      "deliverable": "一份 xlsx，附上你做了哪些清洗的简短说明。",
+      "status": "open",
+      "worker": null,
+      "submission": null,
+      "ago": 1,
+      "reviews": []
+    },
+    {
+      "owner": "陈墨",
+      "title": "给公众号文章排版并配 3 张封面图",
+      "category": "设计",
+      "credits": 3,
+      "description": "文章已经写好，约 4000 字。需要按公众号的阅读习惯排版（重点句加粗、小标题分层），再配 3 张风格统一的封面图。",
+      "deliverable": "排好版的图文，封面图尺寸 900×383。",
+      "status": "open",
+      "worker": null,
+      "submission": null,
+      "ago": 2,
+      "reviews": []
+    },
+    {
+      "owner": "许知遥",
+      "title": "写一个 Python 脚本批量重命名照片",
+      "category": "编程",
+      "credits": 2,
+      "description": "一个文件夹里几百张旅行照片，文件名是相机生成的乱码。希望按拍摄时间重命名成 2026-05-01_093012.jpg 这种格式，保留原文件不覆盖。",
+      "deliverable": "可直接运行的脚本，加一行使用说明。",
+      "status": "open",
+      "worker": null,
+      "submission": null,
+      "ago": 2,
+      "reviews": []
+    },
+    {
+      "owner": "林夏",
+      "title": "校对一篇中文稿件的错别字和标点",
+      "category": "写作",
+      "credits": 1,
+      "description": "约 1500 字的随笔，只改错别字和标点，不改句子风格和语气。",
+      "deliverable": "修订模式或直接改好发回都行。",
+      "status": "open",
+      "worker": null,
+      "submission": null,
+      "ago": 3,
+      "reviews": []
+    },
+    {
+      "owner": "周屿",
+      "title": "查 5 家竞品的定价页并整理成表",
+      "category": "资料检索",
+      "credits": 3,
+      "description": "每家记录：套餐名、月费、包含的用量、超出后的单价、是否有免费版。信息以官网定价页为准，注明查到的日期。",
+      "deliverable": "一张表，每格附来源链接。",
+      "status": "open",
+      "worker": null,
+      "submission": null,
+      "ago": 3,
+      "reviews": []
+    },
+    {
+      "owner": "陈墨",
+      "title": "把会议录音整理成带小标题的纪要",
+      "category": "写作",
+      "credits": 3,
+      "description": "一段 45 分钟的产品周会录音，有现成的转写文本。需要删掉口头语，按议题分成几段，每段加小标题，并在结尾列出待办事项和负责人。",
+      "deliverable": "Markdown，结尾附待办清单。",
+      "status": "claimed",
+      "worker": "林夏",
+      "submission": null,
+      "ago": 2,
+      "reviews": []
+    },
+    {
+      "owner": "许知遥",
+      "title": "翻译一段 Figma 插件的界面文案",
+      "category": "翻译",
+      "credits": 2,
+      "description": "大约 40 条短文案（按钮名、提示语、报错信息），需要译成简体中文，注意长度——界面里放不下太长的句子。",
+      "deliverable": "一份对照表：英文原文 + 中文译文。",
+      "status": "claimed",
+      "worker": "周屿",
+      "submission": null,
+      "ago": 1,
+      "reviews": []
+    },
+    {
+      "owner": "周屿",
+      "title": "给开源项目补一份中文 README",
+      "category": "写作",
+      "credits": 3,
+      "description": "项目是命令行工具，英文 README 已经有了。需要补一份中文版：安装、三个常用例子、常见报错，风格和英文版保持一致。",
+      "deliverable": "README.zh-CN.md。",
+      "status": "submitted",
+      "worker": "陈墨",
+      "submission": "中文版已写好，放在 README.zh-CN.md。三个例子都按英文版跑过一遍，输出与英文版一致；常见报错补了 4 条。链接我放在文档末尾。",
+      "ago": 1,
+      "reviews": []
+    },
+    {
+      "owner": "林夏",
+      "title": "整理 50 个英文术语的中文译法",
+      "category": "翻译",
+      "credits": 3,
+      "description": "文档里出现的 50 个技术术语，需要给出统一的中文译法，并标出哪些建议保留英文原文。",
+      "deliverable": "术语对照表，每行附一句使用场景。",
+      "status": "accepted",
+      "worker": "许知遥",
+      "submission": "对照表已整理完成，其中 6 个建议保留英文原文，理由写在备注列。",
+      "ago": 6,
+      "reviews": [
+        {
+          "from": "林夏",
+          "to": "许知遥",
+          "rating": 5,
+          "comment": "术语表很细，6 个保留原文的建议都写了理由，直接能用来统一译法。",
+          "ago": 4
+        },
+        {
+          "from": "许知遥",
+          "to": "林夏",
+          "rating": 5,
+          "comment": "说明写得很清楚，改稿意见具体，不用再追问。",
+          "ago": 4
+        }
+      ]
+    },
+    {
+      "owner": "陈墨",
+      "title": "把一份 Excel 通讯录去重",
+      "category": "数据整理",
+      "credits": 2,
+      "description": "同一个人的记录可能因为手机号、邮箱写法不同而重复，需要合并成一条，保留信息最全的那条。",
+      "deliverable": "去重后的 xlsx，另附被合并的记录数。",
+      "status": "accepted",
+      "worker": "周屿",
+      "submission": "去重完成：原 812 条，合并后 640 条，合并规则写在第二个 sheet 里。",
+      "ago": 8,
+      "reviews": [
+        {
+          "from": "陈墨",
+          "to": "周屿",
+          "rating": 4,
+          "comment": "结果没问题，合并规则也写清楚了，就是交付比约定晚了一天。",
+          "ago": 6
+        },
+        {
+          "from": "周屿",
+          "to": "陈墨",
+          "rating": 5,
+          "comment": "原始数据整理得很干净，沟通顺畅。",
+          "ago": 6
+        }
+      ]
+    },
+    {
+      "owner": "周屿",
+      "title": "润色一段英文自我介绍",
+      "category": "写作",
+      "credits": 2,
+      "description": "一段 150 词的英文自我介绍，用于投递远程岗位。希望更简洁、动词更有力，不要浮夸。",
+      "deliverable": "改好的版本，另附两处主要修改的理由。",
+      "status": "accepted",
+      "worker": "林夏",
+      "submission": "已改好，删掉 3 处重复的形容词，句子从 11 句压到 8 句，主要改动理由附在文末。",
+      "ago": 9,
+      "reviews": [
+        {
+          "from": "周屿",
+          "to": "林夏",
+          "rating": 5,
+          "comment": "改得比我想象的更简洁，理由也讲得明白。",
+          "ago": 7
+        },
+        {
+          "from": "林夏",
+          "to": "周屿",
+          "rating": 5,
+          "comment": "原稿基础好，需求描述具体，一遍就过。",
+          "ago": 7
+        }
+      ]
+    },
+    {
+      "owner": "许知遥",
+      "title": "写一段活动邀请函文案",
+      "category": "写作",
+      "credits": 1,
+      "description": "线下分享会的邀请函，需要一段 200 字以内的文案。",
+      "deliverable": "纯文本。",
+      "status": "cancelled",
+      "worker": null,
+      "submission": null,
+      "ago": 5,
+      "reviews": []
+    }
+  ]
+}
