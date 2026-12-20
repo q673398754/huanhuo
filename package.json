@@ -1,0 +1,41 @@
+{
+  "name": "huanhuo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "换活 — 任务换任务的撮合社区，工分只在社区内流转，不提现、不转让。",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "vite",
+    "gen:fonts": "node scripts/gen-fonts.mjs",
+    "build": "node scripts/gen-fonts.mjs && vite build",
+    "build:demo": "node scripts/gen-fonts.mjs && vite build --mode demo",
+    "preview:demo": "vite preview --outDir dist-demo --port 4173 --strictPort",
+    "start": "node server/index.js",
+    "seed": "node server/seed.js",
+    "test": "node --test --test-timeout=30000 --test-force-exit tests/api.test.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/noto-sans-sc": "^5.3.2",
+    "@fontsource/noto-serif-sc": "^5.3.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}
